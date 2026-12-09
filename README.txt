@@ -1,0 +1,1 @@
+압축 해제 후 VS Code에서 SKIN_CHECK 폴더 열기 → index.html 우클릭 → Open with Live Server. 이미지 순서는 업로드 순서입니다. 원본 페이지 번호의 중복/누락은 유지했습니다. 피부 수치는 예시이며 실제 AI 분석이나 구매/상담 연동은 없습니다.
