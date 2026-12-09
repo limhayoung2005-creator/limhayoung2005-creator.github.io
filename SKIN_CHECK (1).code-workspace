@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../SKIN_CHECK_INTERACTIVE (1)/SKIN_CHECK"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "SKIN_CHECK (1)"
+	}
+}
